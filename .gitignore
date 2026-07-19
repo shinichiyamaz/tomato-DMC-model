@@ -47,3 +47,13 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# macOS
+.DS_Store
+
+# RStudio project file (optional)
+*.Rproj
+
+# renv (if not using renv)
+renv/library/
+renv/staging/
