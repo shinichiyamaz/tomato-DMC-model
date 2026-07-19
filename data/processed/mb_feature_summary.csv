@@ -1,0 +1,4 @@
+"profile","n_samples","n_features"
+"mb_phylum",301,17
+"mb_family",301,102
+"mb_kegg_pathway",301,159
