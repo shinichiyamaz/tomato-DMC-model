@@ -2,6 +2,13 @@
 
 Reproducible R workflow and model-ready input data for the manuscript **Model-guided design of defined microbial communities reveals interactions underpinning plant growth and stress tolerance**.
 
+
+## Workflow
+
+![Overview of the predictive models and modeling workflow](figures/workflow.png)
+
+**Figure 1.** Overview of the predictive models and modeling workflow.
+
 ## Models
 
 - **DMC-C model:** nine-member DMC composition, tomatine, daidzein, cultivation temperature, and all pairwise interactions.
