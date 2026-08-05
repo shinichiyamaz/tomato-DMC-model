@@ -95,7 +95,7 @@ Publishing both raw inputs and compact model-ready tables makes the workflow aud
 
 If you use this repository, please cite:
 
-Yamazaki, S. tomato-DMC-model (Version 1.0.0). Zenodo.
+Yamazaki, S., Nakayasu, M., Kanai, K., et al. tomato-DMC-model (Version 1.0.0). Zenodo.
 https://doi.org/10.5281/zenodo.21799810
 
 ## License
