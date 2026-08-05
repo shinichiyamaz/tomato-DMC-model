@@ -91,6 +91,13 @@ The historical analysis fitted the microbiome-derived profiles separately rather
 
 Publishing both raw inputs and compact model-ready tables makes the workflow auditable while allowing users to reproduce model fitting without repeating historical preprocessing. The preprocessing scripts document how each processed table was generated.
 
+## Citation
+
+If you use this repository, please cite:
+
+Yamazaki, S. tomato-DMC-model (Version 1.0.0). Zenodo.
+https://doi.org/10.5281/zenodo.21799810
+
 ## License
 
 MIT License.
